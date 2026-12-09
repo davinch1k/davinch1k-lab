@@ -2,7 +2,13 @@
   "name": "@davinch1k-lab/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev": "nx run web:dev --outputStyle=stream-without-prefixes",
+    "build": "nx run web:build --outputStyle=static",
+    "start": "nx run web:start --outputStyle=stream-without-prefixes",
+    "lint": "nx run web:lint --outputStyle=static",
+    "typecheck:web": "nx run web:typecheck --outputStyle=static"
+  },
   "private": true,
   "dependencies": {
     "next": "~16.1.6",

@@ -2,8 +2,29 @@
   "name": "@davinch1k-lab/web",
   "version": "0.0.1",
   "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
   "nx": {
-    "sourceRoot": "apps/web/src"
+    "sourceRoot": "apps/web/src",
+    "targets": {
+      "dev": {
+        "...": true,
+        "options": {
+          "env": {
+            "PORT": "3333"
+          }
+        }
+      },
+      "start": {
+        "...": true,
+        "options": {
+          "env": {
+            "PORT": "3333"
+          }
+        }
+      }
+    }
   },
   "dependencies": {
     "classnames": "^2.5.1",
