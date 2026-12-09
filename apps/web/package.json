@@ -1,0 +1,18 @@
+{
+  "name": "@davinch1k-lab/web",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "sourceRoot": "apps/web/src"
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "next": "~16.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "sass": "^1.109.0"
+  }
+}
